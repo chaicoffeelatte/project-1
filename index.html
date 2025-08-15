@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee 8-Puzzle</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>☕ Coffee 8-Puzzle</h1>
+    <div class="hud">
+      <div id="timer">Time: 0:00</div>
+      <button id="shuffleBtn" aria-label="Shuffle and start">Shuffle & Start</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="board" aria-label="8 puzzle board" role="grid"></div>
+  </main>
+
+  <!-- Coffee win overlay -->
+  <div id="coffee-overlay" aria-hidden="true">
+  <div class="stars-container"></div>
+  <div class="overlay-text">YOU NAILED IT U ABSOLUTE DIVAAAAAAAAAAAAA (FROM CHAICOFEELATTE)!</div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
